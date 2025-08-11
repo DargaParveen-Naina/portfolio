@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMS</title>
+</head>
+
+<body>
+    <center>
+        <img src="./Images/Screenshot 2025-07-28 153044.png" width="800">
+    </center>
+    <form action="submit.html" method="get" autocomplete="off">
+        <fieldset>
+            <legend><b><span style="color:white; background-color:blue;padding:8px 12px">Applicant Details</span></b></legend>
+            <table border-collapse:collapse; width="100%">
+                <tr>
+                    <td>
+                        <label for="Name">Name<span style="color: red;"><sup>*</sup></span></label>
+                        <input type="text" name="Name" id="Name">
+                    </td>
+                    <td>
+                        <label for="FG">Father's/Guardian's Name<span style="color: red;"><sup>*</sup></span></label>
+                        <input type="text" name="FG" id="FG">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="Date">Date of Birth<span style="color: red;"><sup>*</sup></span></label>
+                        <input type="text" name="Date" id="Date">
+                    </td>
+                    <td>
+                        <label for="Gender">Gender<span style="color: red;"><sup>*</sup></span></label>
+                        <label for="Male">Male</label>
+                        <input type="radio" name="Gender" id="Male">
+                        <label for="Female">Female</label>
+                        <input type="radio" name="Gender" id="Female">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Age as on:</label>
+                        <input type="text" name="Age" id="Age" size="1">
+                        <label for="Age">Year(s)</label>
+                        <input type="text" name="Age" id="Age" size="1">
+                        <label for="Age">Month(s)</label>
+                        <input type="text" name="Age" id="Age" size="1">
+                        <label for="Age">Day(s)</label>
+                    </td>
+                    <td>
+                        <label for="Aadhaar">Aadhaar No:</label>
+                        <input type="text" name="Aadhaar" id="Aadhaar" required maxlength="12" minlength="12" size="25">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="WhatsAppNo">WhatsApp No<span style="color: red;"><sup>*</sup></span></label>
+                        <input type="text" name="WhatsApp No" id="WhatsApp No">
+                    </td>
+                    <td>
+                        <label for="Email-Id">Email-Id<span style="color: red;"><sup>*</sup></span></label>
+                        <input type="text" name="Email-Id" id="Email-Id">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="Photo">Photo<span style="color: red;"><sup>*</sup></span></label>
+                        <input type="file">
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><b><span style="color:white; background-color:blue;padding:8px 12px">Residential Address Details</span></b></legend>
+            <table>
+                <tr>
+                    <td>
+                        <label for="AD">Applicant's Address<span style="color: red;"><sup>*</sup></span></label>
+                        <input type="text" name="Email-Id" id="AD">
+                    </td>
+                    <td>
+                        <label for="District">District<span style="color: red;"><sup>*</sup></span></label>
+                        <select id="District" name="District">
+                            <option value="hyderabad">HYDERABAD</option>
+                            <option value="rangareddy">SANGAREDDY</option>
+                            <option value="nalgonda">VIKARABAD</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="Mandal">Mandal<span style="color: red;"><sup>*</sup></span></label>
+                        <select id="District" name="District">
+                            <option value="hyderabad">HYDERABAD</option>
+                        </select>
+                    </td>
+                    <td>
+                        <label for="Village">Village<span style="color: red;"><sup>*</sup></span></label>
+                        <select id="District" name="District">
+                            <option value="hyderabad">HYDERABAD</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="Pincode">Pincode<span style="color: red;"><sup>*</sup></span></label>
+                        <input type="text" name="Village" id="Village">
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><b><span style="color:white; background-color:blue;padding:8px 12px">Pass Type Details</span></b></legend>
+            <table>
+                <tr>
+                    <td>
+                        <label for="City">City<span style="color: red;"><sup>*</sup></span></label>
+                        <select id="District" name="District">
+                            <option value="hyderabad">HYDERABAD</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="Pass Type">Pass Type<span style="color: red;"><sup>*</sup></span></label>
+                        <select id="Pass Type" name="Pass Type">
+                            <option value="">--Select Pass Type--</option>
+                            <option value="greater pass">GREATER PASS</option>
+                            <option value="general ordinary route pass mtly">GENERAL ORDINARY ROUTE PASS MTLY</option>
+                            <option value="general metro express route pass mtly">GENERAL METRO EXPRESS ROUTE PASS MTLY</option>
+                            <option value="ordinary pass">ORDINARY PASS</option>
+                            <option value="metro express pass">METRO EXPRESS PASS</option>
+                            <option value="metro deluxe pass">METRO DELUXE PASS</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><b><span style="color:white; background-color:blue;padding:8px 12px">Mode of Payment & Pass Collection</span></b></legend>
+            <table>
+                <tr>
+                    <td>
+                        <label for="PM">Payment Mode<span style="color: red;"><sup>*</sup></span></label>
+                        <select id="PM" name="PM">
+                            <option value="">Select Payment Mode</option>
+                            <option value="Payment at Counter">Payment at Counter</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="PDM">Pass Delivery Mode<span style="color: red;"><sup>*</sup></span></label>
+                        <select id="PM" name="PM">
+                            <option value="">Select Pass Delivery Mode</option>
+                            <option value="At Counter">At Counter</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="Centre">Center at which you want to collect Pass<span style="color: red;"><sup>*</sup></span></label>
+                        <select id="PM" name="PM">
+                            <option value="">---Select---</option>
+                            <option value="">RTC-AFZALGUNJ--HYD [28-07-2025]</option>
+                            <option value="">RTC CHARMINAR--HYD [28-07-2025]</option>
+                            <option value="">RTC JBS--HYD [28-07-2025]</option>
+                            <option value="">RTC KOTI--HYD [28-07-2025]</option>
+                            <option value="">RTC KPHB--HYD [28-07-2025]</option>
+                            <option value="">RTC KUKATPALLY--HYD [28-07-2025]</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+        <center>
+            <img src="./Images/Screenshot 2025-07-28 193045.png">
+        </center>
+        <center>
+            <input type="SUBMIT" value="SUBMIT">
+        </center>
+        
+    </form>
+
+</body>
+
+</html>
